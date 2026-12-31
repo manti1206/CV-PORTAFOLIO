@@ -3,159 +3,234 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#070b14" />
-    <meta name="description" content="Portafolio y CV interactivo de Anthony Mansilla — Ingeniero de Sistemas, Co-líder del Departamento de Sistemas (MGG) y Desarrollador Full Stack Senior (React 19, React Native, Expo, TypeScript, Supabase/PostgreSQL)." />
+    <meta name="theme-color" content="#070812" />
+    <meta name="description" content="Portafolio y CV interactivo de Anthony Mansilla — Ingeniero de Sistemas, Co-líder del Departamento de Sistemas (MGG) y Desarrollador Full Stack Senior." />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Anthony Mansilla | Ingeniero de Sistemas & Full Stack Developer" />
-    <meta property="og:description" content="35+ módulos integrados, 74 pantallas, 281 políticas RLS y 292 suites de pruebas. Portafolio bilingüe ES/EN con CV imprimible." />
+    <meta property="og:description" content="35+ módulos integrados, 74 pantallas web y móviles, 281 políticas RLS y 292 suites de pruebas. Bilingüe ES/EN con CV imprimible." />
     <meta property="og:url" content="https://manti1206.github.io/CV-PORTAFOLIO/" />
     <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./assets/styles.css" />
     <title>Anthony Mansilla | Ingeniero de Sistemas &amp; Full Stack Developer</title>
   </head>
   <body>
-    <div class="ambient-bg" aria-hidden="true"></div>
-
     <header class="navbar">
       <div class="container nav-inner">
-        <a href="#top" class="brand">
-          <span class="brand-mark">AM</span>
-          <span>Anthony Mansilla</span>
+        <a href="#home" class="brand">
+          <span class="brand-icon">&lt;/&gt;</span>
+          <span>Anthony.dev</span>
         </a>
 
         <nav class="nav-links" id="nav-links" aria-label="Navegación principal">
-          <a href="#about" id="nav-about">Perfil</a>
-          <a href="#experience" id="nav-experience">Experiencia</a>
-          <a href="#projects" id="nav-projects">Proyectos</a>
+          <a href="#home" id="nav-home" class="active">Inicio</a>
+          <a href="#about" id="nav-about">Sobre mí</a>
           <a href="#skills" id="nav-skills">Habilidades</a>
-          <a href="#education" id="nav-education">Formación</a>
+          <a href="#projects" id="nav-projects">Proyectos</a>
+          <a href="#experience" id="nav-experience">Experiencia</a>
           <a href="#contact" id="nav-contact">Contacto</a>
         </nav>
 
         <div class="nav-actions">
           <button type="button" class="icon-btn" id="lang-toggle" aria-label="Cambiar idioma">EN</button>
           <button type="button" class="icon-btn" id="theme-toggle" aria-label="Cambiar tema">☀️</button>
-          <button type="button" class="icon-btn accent hide-mobile" id="print-btn">
-            <span>⎙</span>
-            <span id="print-btn-label">CV PDF</span>
-          </button>
+          <a href="#contact" class="btn-hire hide-mobile">
+            <span id="nav-hire-label">Contrátame</span>
+            <span>↗</span>
+          </a>
           <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Abrir menú">☰</button>
         </div>
       </div>
     </header>
 
-    <main id="top">
-      <section class="hero">
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="home">
         <div class="container hero-grid">
           <div>
-            <div class="status-pill">
-              <span class="status-dot"></span>
-              <span id="hero-badge">Disponible para proyectos y oportunidades remotas</span>
-            </div>
-            <h1>Anthony <span class="accent-text">Mansilla</span></h1>
-            <p class="hero-role" id="hero-role">Ingeniero de Sistemas · Co-líder del Departamento de Sistemas (MGG)</p>
-            <p class="hero-subtitle" id="hero-subtitle">Desarrollador Full Stack Senior y Encargado de SOS La Guaira</p>
+            <div class="eyebrow-pill" id="hero-badge">INGENIERO DE SISTEMAS · FULL STACK</div>
+            <h1 class="hero-title">
+              <span id="hero-greeting">Hola, soy</span>
+              <span class="violet-name" id="hero-name">Anthony</span>
+            </h1>
+            <span class="hero-headline" id="hero-headline">Construyo sistemas web y móviles.</span>
             <p class="print-contact-line" id="print-contact-line"></p>
             <p class="hero-summary" id="hero-summary"></p>
+
             <div class="cta-row">
-              <a href="#projects" class="btn btn-primary" id="cta-projects">Ver proyectos</a>
-              <button type="button" class="btn btn-secondary" id="cta-print">Imprimir / Guardar CV</button>
-              <a href="#contact" class="btn btn-secondary" id="cta-contact">Contactar</a>
+              <a href="#projects" class="btn btn-primary">
+                <span id="cta-projects-label">Ver Proyectos</span>
+                <span>↗</span>
+              </a>
+              <button type="button" class="btn btn-outline" id="cta-print">
+                <span id="cta-print-label">Descargar CV</span>
+                <span>↓</span>
+              </button>
+            </div>
+
+            <div class="tech-strip-wrap">
+              <span class="tech-strip-label" id="tech-strip-label">TECNOLOGÍAS CON LAS QUE TRABAJO</span>
+              <div class="tech-strip" id="tech-strip"></div>
             </div>
           </div>
 
-          <div class="metrics-grid" id="metrics-grid" aria-label="Métricas principales"></div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="dot-matrix"></div>
+            <div class="orb">
+              <span class="orb-monogram">AM</span>
+              <span class="orb-caption">Full Stack · MGG</span>
+            </div>
+            <svg class="curve-arrow" viewBox="0 0 80 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M56 76 C 14 70, 8 44, 34 38 C 52 34, 48 52, 32 50 C 16 48, 12 24, 24 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M16 14 L25 9 L28 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div class="code-card">
+              <div class="code-header">
+                <span>&lt;/&gt; Code</span>
+                <span class="code-dots">
+                  <span style="background:#f59e0b"></span>
+                  <span style="background:#8b5cf6"></span>
+                  <span style="background:#10b981"></span>
+                </span>
+              </div>
+              <pre><span class="tk-kw">const</span> <span class="tk-var">developer</span> <span class="tk-p">= {</span>
+  <span class="tk-key">name</span><span class="tk-p">:</span> <span class="tk-str">"Anthony Mansilla"</span><span class="tk-p">,</span>
+  <span class="tk-key">role</span><span class="tk-p">:</span> <span class="tk-str">"Co-Lead Systems"</span><span class="tk-p">,</span>
+  <span class="tk-key">skills</span><span class="tk-p">: [</span><span class="tk-str">"TS"</span><span class="tk-p">,</span> <span class="tk-str">"React"</span><span class="tk-p">,</span> <span class="tk-str">"Expo"</span><span class="tk-p">],</span>
+  <span class="tk-key">db</span><span class="tk-p">:</span> <span class="tk-str">"PostgreSQL / RLS"</span><span class="tk-p">,</span>
+  <span class="tk-key">ship</span><span class="tk-p">:</span> <span class="tk-str">"CI/CD · 292 suites"</span>
+<span class="tk-p">};</span></pre>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section class="section reveal" id="about">
-        <div class="container">
-          <div class="section-header">
-            <span class="section-tag" id="about-tag">PERFIL PROFESIONAL</span>
+      <!-- ABOUT + 2x2 CROSS METRICS -->
+      <section class="section band-alt reveal" id="about">
+        <div class="container about-grid">
+          <div class="about-copy">
+            <span class="section-tag" id="about-tag">SOBRE MÍ</span>
             <h2 class="section-title" id="about-title"></h2>
+            <div id="about-paragraphs"></div>
+            <a href="#experience" class="btn btn-outline">
+              <span id="about-cta">Ver Trayectoria</span>
+              <span>↓</span>
+            </a>
           </div>
-          <div class="about-grid">
-            <div class="card about-body" id="about-body"></div>
-            <div class="card">
-              <ul class="highlight-list" id="about-highlights"></ul>
-            </div>
+          <div class="metrics-cross" id="metrics-cross" aria-label="Métricas clave"></div>
+        </div>
+      </section>
+
+      <!-- SKILLS 3x3 -->
+      <section class="section reveal" id="skills">
+        <div class="container">
+          <div class="section-header center">
+            <span class="section-tag" id="skills-tag">MIS HABILIDADES</span>
+            <h2 class="section-title" id="skills-title">Tecnologías que Domino</h2>
+          </div>
+          <div class="skills-bars" id="skills-bars"></div>
+          <div class="extra-skills">
+            <span class="extra-skills-label" id="extra-skills-label"></span>
+            <div class="tag-row center" id="extra-skills-tags"></div>
           </div>
         </div>
       </section>
 
-      <section class="section reveal" id="experience">
+      <!-- FEATURED PROJECTS -->
+      <section class="section band-alt reveal" id="projects">
         <div class="container">
-          <div class="section-header">
-            <span class="section-tag" id="exp-tag">TRAYECTORIA</span>
-            <h2 class="section-title" id="exp-title">Experiencia Laboral</h2>
-          </div>
-          <div class="timeline" id="experience-list"></div>
-        </div>
-      </section>
-
-      <section class="section reveal" id="projects">
-        <div class="container">
-          <div class="section-header">
-            <span class="section-tag" id="projects-tag">PORTAFOLIO</span>
-            <h2 class="section-title" id="projects-title">Proyectos Destacados</h2>
+          <div class="section-header center">
+            <span class="section-tag" id="projects-tag">PROYECTOS DESTACADOS</span>
+            <h2 class="section-title" id="projects-title">Algunos de Mis Proyectos</h2>
           </div>
           <div class="filter-bar" id="projects-filters"></div>
           <div class="projects-grid" id="projects-grid"></div>
         </div>
       </section>
 
-      <section class="section reveal" id="skills">
+      <!-- EXPERIENCE & EDUCATION -->
+      <section class="section reveal" id="experience">
         <div class="container">
-          <div class="section-header">
-            <span class="section-tag" id="skills-tag">CAPACIDADES TÉCNICAS</span>
-            <h2 class="section-title" id="skills-title">Stack y Habilidades</h2>
+          <div class="section-header center">
+            <span class="section-tag" id="exp-tag">TRAYECTORIA</span>
+            <h2 class="section-title" id="exp-title">Experiencia Laboral</h2>
           </div>
-          <div class="skills-grid" id="skills-grid"></div>
-        </div>
-      </section>
+          <div class="timeline" id="experience-list"></div>
 
-      <section class="section reveal" id="education">
-        <div class="container">
-          <div class="section-header">
-            <span class="section-tag" id="edu-tag">FORMACIÓN</span>
-            <h2 class="section-title" id="edu-title">Educación, Idiomas y Cursos</h2>
-          </div>
-          <div class="edu-grid">
-            <div class="card">
-              <h3 class="project-title" id="edu-card-title">Formación Académica</h3>
-              <div id="education-list"></div>
+          <div class="edu-row">
+            <div class="mini-card">
+              <h4 id="edu-card-title">Formación Académica</h4>
+              <strong id="edu-degree"></strong>
+              <p id="edu-school"></p>
+              <p id="edu-period"></p>
             </div>
-            <div class="card">
-              <h3 class="project-title" id="lang-card-title">Idiomas</h3>
+            <div class="mini-card">
+              <h4 id="lang-card-title">Idiomas</h4>
               <div id="languages-list"></div>
             </div>
-            <div class="card">
-              <h3 class="project-title" id="courses-card-title">Cursos Complementarios</h3>
-              <ul class="courses-list" id="courses-list"></ul>
+            <div class="mini-card">
+              <h4 id="courses-card-title">Cursos 2025</h4>
+              <ul class="mini-list" id="courses-list"></ul>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section class="section reveal" id="contact">
-        <div class="container">
-          <div class="section-header">
-            <span class="section-tag" id="contact-tag">CONTACTO DIRECTO</span>
-            <h2 class="section-title" id="contact-title"></h2>
-            <p class="section-subtitle" id="contact-subtitle"></p>
-          </div>
-          <div class="contact-grid" id="contact-grid"></div>
         </div>
       </section>
     </main>
 
-    <footer class="footer">
-      <div class="container footer-inner">
-        <span id="footer-copy"></span>
-        <span id="footer-note"></span>
+    <!-- 3-COLUMN CONTACT & FOOTER -->
+    <footer class="contact-band" id="contact">
+      <div class="container">
+        <div class="contact-3col">
+          <div>
+            <span class="section-tag" id="contact-tag">TRABAJEMOS JUNTOS</span>
+            <h2 id="contact-title"></h2>
+            <p id="contact-subtitle"></p>
+            <a href="mailto:anthonymansilla1206@gmail.com" class="btn btn-primary">
+              <span id="contact-cta">Ponte en Contacto</span>
+              <span>↗</span>
+            </a>
+          </div>
+
+          <div class="quote-card">
+            <div class="quote-mark">“</div>
+            <p class="quote-text" id="quote-text"></p>
+            <div class="quote-author">
+              <div class="quote-avatar">AM</div>
+              <div>
+                <strong id="quote-author" style="display:block;font-size:0.9rem"></strong>
+                <span id="quote-role" style="font-size:0.78rem;color:var(--text-muted)"></span>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <span class="section-tag" id="follow-label">CONECTEMOS</span>
+            <div class="social-row">
+              <a class="social-btn" href="https://github.com/manti1206" target="_blank" rel="noopener noreferrer" title="GitHub">GH</a>
+              <a class="social-btn" href="https://wa.me/584126941238" target="_blank" rel="noopener noreferrer" title="WhatsApp">WA</a>
+              <a class="social-btn" href="https://soslaguaira.com" target="_blank" rel="noopener noreferrer" title="soslaguaira.com">🌐</a>
+              <a class="social-btn" href="mailto:anthonymansilla1206@gmail.com" title="Correo">✉</a>
+            </div>
+            <div class="direct-line">
+              <a href="mailto:anthonymansilla1206@gmail.com">anthonymansilla1206@gmail.com</a>
+              <button type="button" class="copy-mini no-print" id="copy-email">Copiar</button>
+            </div>
+            <div class="direct-line">
+              <a href="https://wa.me/584126941238" target="_blank" rel="noopener noreferrer">+58 412 694 1238</a>
+              <button type="button" class="copy-mini no-print" id="copy-phone">Copiar</button>
+            </div>
+            <div class="direct-line" style="color:var(--text-muted);font-size:0.82rem">
+              <span>Ciudad Guayana, Bolívar, Venezuela</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span id="footer-rights"></span>
+          <span id="footer-made"></span>
+        </div>
       </div>
     </footer>
 
